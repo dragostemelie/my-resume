@@ -29,5 +29,6 @@ jobs:
                   port: 22
                   user: ${{ secrets.SFTP_USER }}
                   pass: ${{ secrets.SFTP_PASSWORD }}
+                  settings: "sftp:auto-confirm=yes; net:max-retries=2; net:timeout=20; net:reconnect-interval-base=5"
                   localDir: "./out"
                   remoteDir: "/public_html/my-resume"

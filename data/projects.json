@@ -2,86 +2,88 @@
   {
     "name": "Nestor",
     "slug": "nestor",
-    "about": "    A skill-based talent management platform used by companies worldwide to help cultivate a future-ready workforce and improve employee retention.",
+    "about": "    An AI-native skills and talent intelligence platform used by companies worldwide to map workforce capabilities, close skill gaps and improve employee retention.",
     "technologies": [
+      "typescript",
       "react",
-      "bootstrap",
       "redux",
       "storybook",
-      "mysql",
-      "express"
+      "express",
+      "mysql"
     ],
     "link": "https://nestorup.com",
-    "involvement": "    I played the role of frontend dev. The project was built using React.js, Bootstrap, Redux and TypeScript. For the backend, Express and MySQL were used. I also got involved with Figma to create some of the prototypes."
+    "involvement": "    As a software developer, I build features end to end: React, TypeScript and Redux interfaces from Figma designs, backed by Express APIs and MySQL. I led the front-end modernization, upgrading legacy dependencies, introducing Storybook and a reusable UI kit, and refactoring older modules to modern React and TypeScript. On the server side I built a PDF report engine with right-to-left (Arabic) support, transactional emails, multi-language support, role-based access control and AI-driven skill extraction."
   },
   {
     "name": "Endafun",
     "slug": "endafun",
-    "about": "    A social media app that aims to enhance interactions\n between colleagues outside the office.",
+    "about": "    A social app that helps Endava colleagues connect and organize activities outside the office.",
     "technologies": [
       "react",
-      "mui",
+      "typescript",
       "redux",
-      "docker",
-      "postgres"
+      "mui",
+      "msgraph",
+      "docker"
     ],
     "link": "https://endafun.net",
-    "involvement": "    I played the role of frontend dev. The project was built using React.js, Material UI, Redux and TypeScript. For the backend, Java Spring Boot was used.  I also got the opportunity to use Figma to create some of the app screens."
+    "involvement": "    As a front-end developer at Endava, I built the app with React, TypeScript, Redux and Material UI as a Progressive Web App, so colleagues could use it like a native app on any device. I integrated Azure AD single sign-on and Microsoft Graph, worked with a Java Spring Boot back end, and designed some of the app screens in Figma."
   },
   {
     "name": "JDAC Capital",
     "slug": "jdac",
-    "about": "    An innovation focused investment firm located in Singapore.",
+    "about": "    An innovation-focused investment firm based in Singapore, backing fintech, e-commerce and AI companies from seed to growth stage.",
     "technologies": [
       "next",
-      "styled",
-      "axios",
       "typescript",
-      "gsap"
+      "styled",
+      "gsap",
+      "axios"
     ],
     "link": "https://jdac.com",
-    "involvement": "    I developed the company website using Next.js, as part of a 3-member team consisting of a developer, designer, and business owner."
+    "involvement": "    At Enovatika, I built the company website from Figma designs to production with Next.js, TypeScript and styled-components, working in a small team with a designer and the business owner. I created the scroll and page animations with GSAP, made the site fully responsive, and presented progress to the client in regular review meetings."
   },
   {
     "name": "Endavibe",
     "slug": "endavibe",
-    "about": "    The app objective was to offer information and keep the business owners updated in due time about the health of the project and its members.",
+    "about": "    An internal app that keeps business owners up to date on the health of their projects and teams.",
     "technologies": [
       "react",
-      "mui",
-      "chartjs",
       "typescript",
-      "redux"
+      "redux",
+      "mui",
+      "msgraph",
+      "chartjs"
     ],
     "link": "",
-    "involvement": "    I developed the frontend part, in team with another colleague using React.js, Material UI and TypeScript. For the email templates we used HTML tables. We added Chart.Js for dashboard stats and reports."
+    "involvement": "    I led the front-end development of this internal Endava project, working with another developer, setting coding standards and reviewing code. We built it with React, TypeScript, Redux and Material UI, integrated Azure AD single sign-on and Microsoft Graph, added Chart.js dashboards for project stats and reports, and created HTML email templates for notifications."
   },
   {
     "name": "IT School",
     "slug": "itschool",
-    "about": "    IT School is one of the biggest IT course centres in Romania",
+    "about": "    One of Romania's largest IT training communities, with over 20,000 graduates and internationally certified courses for career changers.",
     "technologies": [
       "next",
-      "styled",
-      "axios",
       "typescript",
-      "mongo"
+      "styled",
+      "mongo",
+      "axios"
     ],
     "link": "https://itschool.ro",
-    "involvement": "    I developed the company website using Next.js, as part of a 3-member team consisting of a developer, designer, and business owner."
+    "involvement": "    A few months after graduating from IT School's front-end program, I came back to build their new website at Enovatika. I developed it from Figma designs to production with Next.js, TypeScript and styled-components, working with a designer and the business owner, and connected the course pages to content stored in MongoDB."
   },
   {
     "name": "Timișoara Startups",
     "slug": "tms",
-    "about": "    A community-driven initiative that brings together local entrepreneurs and makers that strive to make a difference.",
+    "about": "    A community-driven platform that showcases Timișoara's startups, founders and makers, and brings the local innovation scene together.",
     "technologies": [
       "react",
       "styled",
-      "axios",
       "markdown",
-      "express"
+      "express",
+      "axios"
     ],
     "link": "https://timisoarastartups.com/",
-    "involvement": "    I developed the company website using React.js and styled-components as part of a 3-member team consisting of a developer, designer, and business owner."
+    "involvement": "    At Enovatika, I built the first version of the platform from Figma designs with React and styled-components, working with a designer and the community's founder. Startup profiles and articles were written in Markdown, so the team could publish content without touching code, and served through a small Express back end. (The site has since been rebuilt by another team.)"
   }
 ]

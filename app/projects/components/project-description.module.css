@@ -34,6 +34,7 @@
   font-size: 2.4rem;
   color: var(--clr-orange);
 }
+
 .link:hover {
   text-decoration: underline;
 }
@@ -79,6 +80,10 @@
   opacity: 0;
 }
 
+.involvement {
+  padding-right: 16px;
+}
+
 /* ANIMATIONS */
 
 .phone img {
@@ -92,6 +97,7 @@
   .description {
     max-width: 50%;
   }
+
   .description h2 {
     font-size: 3.6rem;
   }
@@ -101,20 +107,25 @@
   .project {
     flex-direction: column-reverse;
   }
+
   .description {
     gap: 3.2rem;
     max-width: 100%;
   }
+
   .description h2 {
     text-align: center;
   }
+
   .technologies {
     gap: 3.2rem;
     justify-content: center;
   }
+
   .link {
     text-align: center;
   }
+
   .phone img {
     position: relative;
     margin: auto;

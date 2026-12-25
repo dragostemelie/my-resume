@@ -46,7 +46,7 @@ export const Footer = ({ downloadName, downloadLink }: Props) => {
                     {downloadName}
                 </a>
             </div>
-            <p>©2025 • Dragos Temelie</p>
+            <p>{`©${new Date().getFullYear()} • Dragoș Temelie`}</p>
         </footer>
     );
 };

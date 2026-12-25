@@ -15,6 +15,7 @@ import typescript from "../assets/technologies/typescript.png";
 import storybook from "../assets/technologies/storybook.png";
 import mysql from "../assets/technologies/mysql.png";
 import bootstrap from "../assets/technologies/bootstrap.png";
+import chartjs from "../assets/technologies/chartjs.png";
 
 export const TECH = {
     axios: {
@@ -43,7 +44,7 @@ export const TECH = {
     },
     msgraph: {
         image: msgraph,
-        name: "Ms Graph",
+        name: "MS Graph",
     },
     mui: {
         image: mui,
@@ -84,5 +85,9 @@ export const TECH = {
     bootstrap: {
         image: bootstrap,
         name: "Bootstrap",
+    },
+    chartjs: {
+        image: chartjs,
+        name: "Chart.js",
     },
 };

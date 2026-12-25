@@ -12,6 +12,9 @@ import notebookScreen from "../../assets/screens/endavibe-screen1.png";
 import projects from "../../../data/projects.json";
 import styles from "../components/layout.module.css";
 
+import { TECH } from "@/app/consts/technologies";
+import techStyles from "../components/project-description.module.css";
+
 const { name, about, technologies, link, involvement } = projects[3];
 
 export default function Endavibe() {
@@ -38,7 +41,20 @@ export default function Endavibe() {
                 <div className={styles.wrapper} style={{ marginTop: -10 }}>
                     <h2>Technologies </h2>
                     <div style={{ height: "2.4rem" }} />
-                    <Image src={techScreen} alt={name} placeholder="blur" />
+                    <div className={techStyles.technologies}>
+                        {technologies.map(tech => {
+                            const item = TECH[tech as keyof typeof TECH];
+                            if (!item) return null;
+                            return (
+                                <div key={tech} className={techStyles.technology}>
+                                    <Image src={item.image} alt={item.name} placeholder="empty" />
+                                    <span>{item.name}</span>
+                                </div>
+                            );
+                        })}
+                    </div>
+                    <div style={{ height: "4.8rem" }} />
+                    <Image src={techScreen} alt={`${name} architecture`} placeholder="blur" style={{ maxWidth: 720 }} />
                     <div style={{ height: "2.4rem" }} />
                     <h2>Involvement </h2>
                     <p>&nbsp;&nbsp;&nbsp;&nbsp;{involvement}</p>

@@ -1,46 +1,58 @@
 {
   "name": "Dragoș Temelie",
   "picture": "/resume/dragos-temelie.jpg",
-  "position": "FRONT-END DEVELOPER",
-  "about-me": "    I am passionate about building proper front-end architectures, aiming for simplicity and good coding practices. \n    I am easy to work with and strive to exceed expectations in every project I undertake.",
+  "position": "SOFTWARE DEVELOPER",
+  "about-me": "    Software Developer specialized in React and TypeScript, increasingly working across the stack with Node.js, Express and MySQL to deliver features end to end. \n    I care about clean, maintainable code, reusable components and honest code reviews.",
   "work-experience": [
     {
       "period": "JUN 2023 – PRESENT",
-      "role": "Front-End Developer",
+      "role": "Software Developer",
       "company": "Nestor, Iași",
-      "title": "Tech Stack: TypeScript, React, Redux, Chart.js, Konva, Figma, Storybook, Express, MySql, AWS",
-      "description": "• Develop application features using Figma, React, Express, and SASS; \n • Create and deploy test builds (PM2, Amazon EC2);\n • Produce high-quality, scalable, documented code; \n • Opportunistic refactoring on old modules for a more maintainable code; \n • Perform peer code reviews; \n • Working in a fast-paced and ambitious environment;"
+      "title": "Tech Stack: TypeScript, React, Redux, Node.js, Express, MySQL, Chart.js, React Konva, Storybook, SASS, Figma, AWS EC2, PM2",
+      "description": "• Build features end to end for a skills and talent intelligence SaaS platform: React, TypeScript and Redux interfaces from Figma designs, backed by Express API endpoints, MySQL queries and data upgrade scripts \n • Led front-end modernization: upgraded legacy dependencies, introduced Storybook and a reusable UI kit, and refactored legacy modules to modern React and TypeScript practices, improving consistency, maintainability and performance \n • Developed server-side features including a PDF report engine with right-to-left (Arabic) support, transactional emails, multi-language support, role-based access control and AI-driven skill extraction \n • Perform code reviews to enforce architecture standards; deploy development and testing builds with PM2 on AWS EC2"
     },
     {
       "period": "APR 2022 – MAY 2023",
-      "role": "Front-End Developer",
-      "company": "Endava Brașov",
-      "title": "Tech Stack: TypeScript, React, Redux, PWA, Figma, Material UI, Azure SSO",
-      "description": "• Design and develop core application modules using Figma, React, and MUI; \n • Working with Azure SSO; \n • Produce high-quality, scalable, documented code; \n • Perform peer code reviews; \n • Optimize code for maximum efficiency and scalability; \n • Working in a company with an Agile mindset;"
+      "role": "Software Developer (Front-End)",
+      "company": "Endava, Brașov",
+      "title": "Tech Stack: TypeScript, React, Redux, Material UI, PWA, Azure AD (Entra ID) SSO, Figma",
+      "description": "• Led front-end development of an internal project, onboarding new developers, setting coding standards and driving knowledge sharing within the team \n • Developed enterprise front-end modules for client projects using React, TypeScript, Redux and Material UI from Figma designs, including Progressive Web App features for responsive, cross-device use \n • Integrated Azure AD single sign-on and optimized components and state management for better performance \n • Performed peer code reviews to maintain coding standards and architecture consistency within Agile delivery cycles"
     },
     {
       "period": "SEP 2021 – APR 2022",
-      "role": "Front-End Developer",
-      "company": "Enovatika Timișoara",
-      "title": "Tech Stack: TypeScript, React, Redux, Next.js, Figma, styled-components",
-      "description": "• Develop applications using Figma, React, and Next.js; \n • Working with TypeScript, Redux, and styled-components; \n • Creating projects from start to finish respecting the agreed design;\n • Creating beautiful UI animations using JavaScript and CSS; \n • Collaborating with backend developers and reviewing the end-to-end flow; \n • Working directly with clients and business stakeholders;"
+      "role": "Software Developer (Front-End)",
+      "company": "Enovatika, Timișoara",
+      "title": "Tech Stack: TypeScript, React, Redux, Next.js, styled-components, Figma",
+      "description": "• Built responsive websites and web applications for clients across multiple industries, taking projects from Figma designs to production with React, Next.js, TypeScript and Redux \n • Created interactive UI elements and animations with JavaScript and CSS, working closely with designers to deliver polished user experiences \n • Presented work to clients in regular meetings and turned their feedback into improvements; integrated backend APIs and validated end-to-end flows with backend developers"
     },
     {
-      "period": "FEB 2021 - SEP 2021",
-      "role": "Junior Web Developer",
+      "period": "FEB 2021 – SEP 2021",
+      "role": "Junior Web Developer Trainee",
       "company": "IT School, Timișoara",
-      "title": "",
-      "description": "Successfully completed the Front-end Web Development internship, enhancing my knowledge of the following technologies: \n • HTML & CSS \n • JavaScript \n • Bootstrap \n • Git \n • React.js"
+      "title": "Tech Stack: HTML, CSS, JavaScript, Bootstrap, Git, React",
+      "description": "• Completed a Front-End Web Development training program covering HTML, CSS, JavaScript, Bootstrap, Git, and React. Built practical projects applying modern front-end development concepts and version control workflows."
     },
     {
-      "period": "APR 2018 - APR 2021",
-      "role": "Database Administrator",
+      "period": "AUG 2018 – AUG 2021",
+      "role": "Database Administrator & Software Developer",
       "company": "Sara, Buzău",
-      "title": "Tech Stack: VBA, PHP, JQuery, Datatables, MySql",
-      "description": "• Maintenance and development of the ERP application(WinMentor) used in the company; \n • Created business-specific automated reports and analyses using Excel and VBA; \n • Created a live reports application using PHP, JavaScript, and Datatables; \n • Maintenance and configuration of users workstations; \n • Maintenance of the on-site network(servers, routers);"
+      "title": "Tech Stack: PHP, JavaScript, jQuery, DataTables, MySQL, VBA, Excel",
+      "description": "• Drove the company's transition from paper-based processes to digital workflows at a European manufacturer, improving operational efficiency and reducing errors \n • Built a live reporting web application with PHP, JavaScript and DataTables on MySQL, and developed automated reports and business analysis tools in Excel and VBA \n • Maintained and extended the company ERP system (WinMentor) to support internal business processes \n • Supported IT operations, including workstation configuration, server maintenance and local network administration"
     }
   ],
   "certificates": [
+    {
+      "date": "2026",
+      "title": "Deep JavaScript Foundations",
+      "description": "Frontend Masters, Kyle Simpson",
+      "link": ""
+    },
+    {
+      "date": "2023",
+      "title": "OOP in JavaScript",
+      "description": "Code with Mosh (online course)",
+      "link": ""
+    },
     {
       "date": "2022",
       "title": "Programming using HTML and CSS",
@@ -55,50 +67,43 @@
     },
     {
       "date": "2021",
-      "title": "Front-end Web Developer",
-      "description": "IT School Timișoara",
-      "link": ""
-    },
-    {
-      "date": "2021",
-      "title": "Certificate Web Developer",
+      "title": "Front-End Developer Certification",
       "description": "Romanian Ministry of Education",
       "link": ""
     }
   ],
   "education": [
     {
-      "date": "2021",
-      "title": "Web development",
-      "description": "IT School course"
-    },
-    {
-      "date": "2021",
-      "title": "Object-oriented Programming in JavaScript",
-      "description": "Code  with Mosh: Online course"
+      "date": "2002 – 2005",
+      "title": "Oil Well Drilling and Petroleum Exploitation",
+      "description": "University of Oil and Gas of Ploiești\n(completed only 3 years toward Bachelor’s degree)"
     },
     {
       "date": "1998 – 2002",
-      "title": "College degree",
-      "description": "Computer science - Certified analyst-programmer"
+      "title": "Computer Programmer",
+      "description": "Grigore C. Moisil High School of Buzău"
     }
   ],
   "skills": [
     {
-      "title": "Front-End technologies:",
-      "description": "• JavaScript (ES5, ES6, TypeScript), \n• HTML5, CSS, SASS, styled-components\n• ReactJS, Redux, Redux Thunks\n• NextJS, Material UI"
+      "title": "Front-End:",
+      "description": "• React, TypeScript, JavaScript\n• Redux, Next.js\n• HTML, CSS, SASS, styled-components\n• Material UI, Chart.js, React Konva"
     },
     {
-      "title": "Development experiences:",
-      "description": "• Experience working with Agile methodologies;\n• Experience with MS Graph and SSO logins;\n• Experience with Git;\n• Experience  with Redux, Material UI and PWAs;\n• Experience translating Figma and Zeplin design comps into code;\n• Experience designing components and prototypes using Figma;"
+      "title": "Back-End:",
+      "description": "• Node.js, Express\n• MySQL\n• REST APIs"
+    },
+    {
+      "title": "Tools & Cloud:",
+      "description": "• Git, Webpack, Vite\n• Storybook, Figma\n• AWS EC2, PM2, Docker"
+    },
+    {
+      "title": "Ways of working:",
+      "description": "• Agile (Scrum)\n• Code reviews\n• Reusable component architecture\n• Mentoring and onboarding\n• Client and stakeholder communication"
     },
     {
       "title": "Languages:",
-      "description": "• Romanian - Native;\n• English - Advanced;"
-    },
-    {
-      "title": "Soft skills:",
-      "description": "• Reliable and honest;\n• Results-oriented;\n• Team player;"
+      "description": "• Romanian - Native\n• English - Advanced"
     }
   ]
 }
